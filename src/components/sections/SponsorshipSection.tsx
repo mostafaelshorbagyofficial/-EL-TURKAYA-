@@ -166,14 +166,14 @@ export function SponsorshipSection() {
                   key={brand.id}
                   className="flex flex-col items-center justify-between rounded-2xl border border-[#090C16]/10 bg-[#FFFFFF] p-5 text-center shadow-2xs transition-colors hover:border-[#2F3B8E]/35"
                 >
-                  <div className="flex h-24 w-full items-center justify-center p-2">
+                  <div className="flex h-36 w-full items-center justify-center p-2">
                     <Image
                       src={brand.logo}
                       alt={brand.name[locale]}
-                      width={220}
-                      height={120}
+                      width={260}
+                      height={140}
                       loading="lazy"
-                      className="max-h-20 w-auto max-w-full object-contain"
+                      className="h-auto max-h-32 w-auto max-w-full object-contain"
                     />
                   </div>
                   <div className="mt-3 border-t border-[#090C16]/8 pt-3 w-full">
