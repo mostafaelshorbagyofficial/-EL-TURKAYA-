@@ -9,6 +9,24 @@
   },
   "brands": [
     {
+      "id": "five-roosters",
+      "name": { "ar": "5 ديوك دجاج مقلي", "en": "5 Roosters Fried Chicken" },
+      "category": { "ar": "الأغذية والمطاعم", "en": "Food & Restaurants" },
+      "logo": "/assets/sponsors/5-roosters.png",
+      "source": "Official white-identity sponsor sheet (cropped & cleaned PNG)",
+      "status": "VERIFIED",
+      "publicVisible": true
+    },
+    {
+      "id": "mg-international",
+      "name": { "ar": "إم جي إنترناشيونال للسفر والفيزا", "en": "MG International — Travel & Visa" },
+      "category": { "ar": "السياحة والسفر", "en": "Travel & Tourism" },
+      "logo": "/assets/sponsors/mg-international.png",
+      "source": "Official white-identity sponsor sheet (cropped & cleaned PNG)",
+      "status": "VERIFIED",
+      "publicVisible": true
+    },
+    {
       "id": "dream-store",
       "name": { "ar": "دريم ستور (Dream)", "en": "Dream Store" },
       "category": { "ar": "الإلكترونيات والتجزئة", "en": "Consumer Electronics & Retail" },
@@ -32,24 +50,6 @@
       "category": { "ar": "التكنولوجيا وحلول الأعمال", "en": "Technology & Business Solutions" },
       "logo": "/assets/sponsors/protech.png",
       "source": "D:\\mhare3\\pro\\التركايه\\logo الرعاه\\protech.png",
-      "status": "VERIFIED",
-      "publicVisible": true
-    },
-    {
-      "id": "five-roosters",
-      "name": { "ar": "5 ديوك دجاج مقلي", "en": "5 Roosters Fried Chicken" },
-      "category": { "ar": "الأغذية والمطاعم", "en": "Food & Restaurants" },
-      "logo": "/assets/sponsors/5-roosters.png",
-      "source": "Official white-identity sponsor sheet (cropped & cleaned PNG)",
-      "status": "VERIFIED",
-      "publicVisible": true
-    },
-    {
-      "id": "mg-international",
-      "name": { "ar": "إم جي إنترناشيونال للسفر والفيزا", "en": "MG International — Travel & Visa" },
-      "category": { "ar": "السياحة والسفر", "en": "Travel & Tourism" },
-      "logo": "/assets/sponsors/mg-international.png",
-      "source": "Official white-identity sponsor sheet (cropped & cleaned PNG)",
       "status": "VERIFIED",
       "publicVisible": true
     }
